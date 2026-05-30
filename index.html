@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ЧЗПМ — Завод промышленной модернизации</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <section class="hero">
+        <div class="hero-bg">
+            <img src="assets/bg-factory.png" alt="Завод" class="bg-image">
+            <div class="bg-overlay"></div>
+        </div>
+
+        <!-- Header -->
+        <header class="header">
+            <div class="header-left">
+                <a href="#" class="logo">
+                    <img src="assets/logo.svg" alt="ЧЗПМ">
+                </a>
+                <nav class="nav-main">
+                    <a href="#" class="nav-link has-dropdown">Каталог <svg width="10" height="6" viewBox="0 0 10 6" fill="none"><path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+                    <a href="#" class="nav-link">Проекты</a>
+                </nav>
+            </div>
+            <div class="header-center">
+                <nav class="nav-secondary">
+                    <a href="#" class="nav-link">Новости</a>
+                    <a href="#" class="nav-link has-dropdown">Сервис <svg width="10" height="6" viewBox="0 0 10 6" fill="none"><path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+                    <a href="#" class="nav-link">Контакты</a>
+                </nav>
+            </div>
+            <div class="header-right">
+                <a href="#" class="btn-cta">
+                    ОСТАВИТЬ ЗАЯВКУ
+                    <span class="btn-icon">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M22 2L11 13" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M22 2L15 22L11 13L2 9L22 2Z" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </span>
+                </a>
+                <div class="contact-info">
+                    <a href="tel:+78005003453" class="phone">+7 800 500 34 53</a>
+                    <a href="mailto:info@chzpm.ru" class="email">info@chzpm.ru</a>
+                </div>
+            </div>
+        </header>
+
+        <!-- Hero Content -->
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    РОССИЙСКОЕ<br>
+                    ОБОРУДОВАНИЕ<br>
+                    ДЛЯ ОЧИСТКИ МЕТАЛЛА
+                </h1>
+                <p class="hero-description">
+                    Дробемётные и дробеструйные комплексы полного<br>
+                    цикла — проектирование, производство и поставка по<br>
+                    всей России.
+                </p>
+            </div>
+
+            <!-- Interactive Map -->
+            <div class="map-container">
+                <svg class="russia-map" viewBox="0 0 600 400" xmlns="http://www.w3.org/2000/svg">
+                    <!-- Simplified Russia silhouette -->
+                    <path class="map-shape" d="M50,180 C60,160 80,140 110,130 C130,125 150,120 170,115 C190,110 210,108 230,110 C250,112 270,115 290,120 C310,125 330,130 350,135 C370,140 390,145 410,148 C430,151 450,152 470,150 C490,148 510,145 530,140 C545,136 555,133 565,130 L570,128 C575,145 578,165 575,185 C572,205 565,225 555,240 C545,255 530,265 515,275 C500,285 480,290 460,292 C440,294 420,293 400,290 C380,287 360,282 340,278 C320,274 300,272 280,275 C260,278 240,285 220,290 C200,295 180,298 160,295 C140,292 120,283 105,270 C90,257 78,240 70,220 C62,200 58,185 50,180 Z" fill="rgba(255,255,255,0.15)" stroke="rgba(255,255,255,0.3)" stroke-width="1"/>
+                    
+                    <!-- Connection lines from Chelyabinsk (center) to cities -->
+                    <g class="connection-lines">
+                        <line x1="420" y1="230" x2="180" y2="100" stroke="#FF4500" stroke-width="1" opacity="0.6"/>
+                        <line x1="420" y1="230" x2="220" y2="140" stroke="#FF4500" stroke-width="1" opacity="0.6"/>
+                        <line x1="420" y1="230" x2="310" y2="150" stroke="#FF4500" stroke-width="1" opacity="0.6"/>
+                        <line x1="420" y1="230" x2="270" y2="200" stroke="#FF4500" stroke-width="1" opacity="0.6"/>
+                        <line x1="420" y1="230" x2="340" y2="210" stroke="#FF4500" stroke-width="1" opacity="0.6"/>
+                        <line x1="420" y1="230" x2="520" y2="190" stroke="#FF4500" stroke-width="1" opacity="0.6"/>
+                        <line x1="420" y1="230" x2="480" y2="310" stroke="#FF4500" stroke-width="1" opacity="0.6"/>
+                    </g>
+                </svg>
+
+                <!-- City dots with labels -->
+                <div class="map-dots">
+                    <div class="city-dot" data-city="spb" style="top: 18%; left: 25%;">
+                        <span class="dot"></span>
+                        <span class="city-label">Санкт-Петербург</span>
+                        <div class="tooltip">
+                            <strong>Санкт-Петербург</strong>
+                            <p>Дробемётная установка для очистки листового проката. Производительность 20 т/ч.</p>
+                        </div>
+                    </div>
+                    <div class="city-dot" data-city="msk" style="top: 28%; left: 32%;">
+                        <span class="dot"></span>
+                        <span class="city-label">Москва</span>
+                        <div class="tooltip">
+                            <strong>Москва</strong>
+                            <p>Комплекс дробеструйной очистки труб большого диаметра. 3 линии.</p>
+                        </div>
+                    </div>
+                    <div class="city-dot" data-city="kazan" style="top: 25%; left: 48%;">
+                        <span class="dot"></span>
+                        <span class="city-label">Казань</span>
+                        <div class="tooltip">
+                            <strong>Казань</strong>
+                            <p>Проходная дробемётная установка для балок и швеллеров.</p>
+                        </div>
+                    </div>
+                    <div class="city-dot" data-city="samara" style="top: 42%; left: 38%;">
+                        <span class="dot"></span>
+                        <span class="city-label">Самара</span>
+                        <div class="tooltip">
+                            <strong>Самара</strong>
+                            <p>Камерная дробеструйная установка для крупногабаритных деталей.</p>
+                        </div>
+                    </div>
+                    <div class="city-dot" data-city="ufa" style="top: 45%; left: 52%;">
+                        <span class="dot"></span>
+                        <span class="city-label">Уфа</span>
+                        <div class="tooltip">
+                            <strong>Уфа</strong>
+                            <p>Подвесная дробемётная установка для литья. Серия из 5 машин.</p>
+                        </div>
+                    </div>
+                    <div class="city-dot chelyabinsk" data-city="chel" style="top: 50%; left: 65%;">
+                        <span class="dot dot-main"></span>
+                        <span class="city-label label-main">Челябинск</span>
+                        <div class="tooltip">
+                            <strong>Челябинск — Головной офис</strong>
+                            <p>Производственная площадка ЧЗПМ. Проектирование и сборка оборудования.</p>
+                        </div>
+                    </div>
+                    <div class="city-dot" data-city="ekb" style="top: 32%; left: 75%;">
+                        <span class="dot"></span>
+                        <span class="city-label">Екатеринбург</span>
+                        <div class="tooltip">
+                            <strong>Екатеринбург</strong>
+                            <p>Роликовая дробемётная машина для труб нефтяного сортамента.</p>
+                        </div>
+                    </div>
+                    <div class="city-dot" data-city="novosib" style="top: 68%; left: 78%;">
+                        <span class="dot"></span>
+                        <span class="city-label">Новосибирск</span>
+                        <div class="tooltip">
+                            <strong>Новосибирск</strong>
+                            <p>Тоннельная дробемётная установка непрерывного действия.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
